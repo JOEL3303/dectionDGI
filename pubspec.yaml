@@ -1,0 +1,37 @@
+name: dgi_declaration
+description: Télédéclaration mobile de la TVA (DGI, RDC), reliée au système de détection des fraudes.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.0
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/dgi.png
+  fonts:
+    - family: Archivo
+      fonts:
+        - asset: assets/fonts/Archivo_400Regular.ttf
+        - asset: assets/fonts/Archivo_500Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Archivo_600SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Archivo_700Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Archivo_800ExtraBold.ttf
+          weight: 800
